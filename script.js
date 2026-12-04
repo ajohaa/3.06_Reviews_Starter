@@ -143,7 +143,7 @@ async function postReview(event) {
     }
 
     form.reset();
-    showMessage("Thanks," + review.name + "! Your review was posted.", "success");
+    showMessage("Thanks, " + name + "! Your review was posted.", "success");
     await startReviews();
   } catch (error) {
     console.error(error);
